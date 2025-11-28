@@ -37,7 +37,7 @@ transformers==4.44.2
 ```
 
 ### Reproduce results
-1. We have given the training and testing scripts in [Training](Training) and [Testing](Testing) folders respectively.
+1. We have given the testing scripts in the [Testing](Testing) folder.
 
 ### Prediction
 #### Prerequisites
