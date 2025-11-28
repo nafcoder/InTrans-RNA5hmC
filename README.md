@@ -1,10 +1,12 @@
 # InTrans-RNA5hmC
 
 ### Architecture of InceptionModule
-![inception_module-1](https://github.com/user-attachments/assets/52ae3bc0-b6df-405f-9c11-eea71d8da770)
+<img width="2603" height="1403" alt="1" src="https://github.com/user-attachments/assets/9d0c0524-f2d0-4f82-b458-0af4e563644b" />
+
 
 ### Model architecture of InTrans-RNA5hmC
-![InTrans-RNA5hmC-1](https://github.com/user-attachments/assets/4d34a704-e552-4168-b77f-13b05e00123b)
+<img width="2895" height="2864" alt="2" src="https://github.com/user-attachments/assets/218ba4bb-47aa-43d6-b8c4-aad16b31ca0a" />
+
 
 ### Data availability
 All training and independent datasets are given in the [dataset](Dataset) folder
