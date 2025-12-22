@@ -253,26 +253,3 @@ metrics = calculate_metrics(y_test, y_pred)
 for metric, value in metrics.items():
     print(f"{metric}: {value:.3f}")
 
-fpr, tpr, _ = roc_curve(np.array(y_test), np.array(y_proba))
-
-f = open("./Plot_csvs/fpr.csv", "w", newline="")
-writer = csv.writer(f)
-writer.writerows([[fp] for fp in fpr])
-f.close()
-
-f = open("./Plot_csvs/tpr.csv", "w", newline="")
-writer = csv.writer(f)
-writer.writerows([[tp] for tp in tpr])
-f.close()
-
-precision, recall, _ = precision_recall_curve(np.array(y_test), np.array(y_proba))
-
-f_name = f'./Plot_csvs/precision.csv'
-with open(f_name, 'w', newline='') as file:
-    writer = csv.writer(file)
-    writer.writerows([[p] for p in precision])
-
-f_name = f'./Plot_csvs/recall.csv'
-with open(f_name, 'w', newline='') as file:
-    writer = csv.writer(file)
-    writer.writerows([[r] for r in recall])
